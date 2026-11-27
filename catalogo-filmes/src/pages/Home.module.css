@@ -1,0 +1,29 @@
+
+.home {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.home h1 {
+  color: #e05252;
+  margin-bottom: 25px;
+}
+
+.home p {
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+.botao {
+  display: inline-block;
+  background-color: #a52a2a;
+  color: white;
+  padding: 12px 25px;
+  margin-top: 20px;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+.botao:hover {
+  background-color: #c03939;
+}

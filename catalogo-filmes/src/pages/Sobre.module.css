@@ -1,0 +1,29 @@
+
+.sobre {
+  max-width: 750px;
+  margin: 40px auto;
+  padding: 25px;
+}
+
+.sobre h1 {
+  color: #e05252;
+  margin-bottom: 20px;
+}
+
+.sobre p {
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.sobre h2 {
+  margin-top: 30px;
+  margin-bottom: 15px;
+}
+
+.sobre ul {
+  padding-left: 20px;
+}
+
+.sobre li {
+  margin-bottom: 10px;
+}

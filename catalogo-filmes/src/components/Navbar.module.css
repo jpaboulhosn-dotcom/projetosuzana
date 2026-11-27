@@ -1,0 +1,24 @@
+
+.menu {
+  background-color: #292929;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.menu h2 {
+  color: #e05252;
+}
+
+.links a {
+  color: white;
+  text-decoration: none;
+  margin-right: 20px;
+}
+
+.links a:hover {
+  color: #e05252;
+}

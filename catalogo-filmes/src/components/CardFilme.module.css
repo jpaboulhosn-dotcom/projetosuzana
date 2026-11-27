@@ -1,0 +1,25 @@
+
+.card {
+  background-color: #292929;
+  width: 280px;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.card img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.card h2 {
+  color: #e05252;
+  margin-top: 15px;
+  margin-bottom: 10px;
+}
+
+.card p {
+  margin-bottom: 10px;
+  line-height: 1.4;
+}
